@@ -12,6 +12,8 @@ dist
 dist-ssr
 *.local
 src/firebase.ts
+src/capacitor.config.ts
+
 
 
 # Editor directories and files
