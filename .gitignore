@@ -12,7 +12,7 @@ dist
 dist-ssr
 *.local
 src/firebase.ts
-src/capacitor.config.ts
+capacitor.config.ts
 
 
 
