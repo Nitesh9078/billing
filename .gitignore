@@ -13,7 +13,6 @@ dist-ssr
 *.local
 src/firebase.ts
 capacitor.config.ts
-android/app/src/main/google-services.json
 
 
 # Editor directories and files
