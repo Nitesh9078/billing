@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CompanyManager</string>
+    <string name="title_activity_main">CompanyManager</string>
+    <string name="package_name">com.billings.companyManager</string>
+    <string name="custom_url_scheme">com.billings.companyManager</string>
+</resources>
