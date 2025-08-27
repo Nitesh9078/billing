@@ -12,9 +12,6 @@ dist
 dist-ssr
 *.local
 src/firebase.ts
-capacitor.config.ts
-android/capacitor-cordova-android-plugins.json
-android/app/src/google-services.json
 
 
 # Editor directories and files
